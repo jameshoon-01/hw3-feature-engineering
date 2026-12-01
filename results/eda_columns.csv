@@ -1,0 +1,13 @@
+﻿column,description,dtype,n_unique,n_missing,missing_pct
+PassengerId,승객 번호(식별자),int64,891,0,0.0
+Survived,"생존 여부 (0 = 사망, 1 = 생존). 타깃",int64,2,0,0.0
+Pclass,"객실 등급 (1 = 1등석, 2 = 2등석, 3 = 3등석)",int64,3,0,0.0
+Name,"이름 ('성, 호칭. 이름' 형식)",str,891,0,0.0
+Sex,성별 (male / female),str,2,0,0.0
+Age,나이,float64,88,177,19.865319865319865
+SibSp,함께 탑승한 형제자매/배우자 수,int64,7,0,0.0
+Parch,함께 탑승한 부모/자녀 수,int64,7,0,0.0
+Ticket,티켓 번호,str,681,0,0.0
+Fare,운임,float64,248,0,0.0
+Cabin,객실 번호,str,147,687,77.10437710437711
+Embarked,"탑승 항구 (C = Cherbourg, Q = Queenstown, S = Southampton)",str,3,2,0.22446689113355783

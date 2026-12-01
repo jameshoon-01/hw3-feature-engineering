@@ -1,0 +1,2 @@
+config,model,cv_roc_auc,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc
+AutoML (FLAML),xgboost,0.8888192663310218,0.7877094972067039,0.7719298245614035,0.6376811594202898,0.6984126984126984,0.8497364953886694

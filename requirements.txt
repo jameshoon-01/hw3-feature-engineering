@@ -1,0 +1,8 @@
+# Python 3.12 이상 (3.13에서 실행)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+nbconvert==7.17.2
+ipykernel==7.4.0
